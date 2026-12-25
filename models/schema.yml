@@ -179,3 +179,21 @@ models:
         description: "Number of times the advertisement was displayed."
       - name: click
         description: "Number of clicks received by the advertisement."
+        
+  - name: int_campaigns_day
+    description: "Intermediate model that aggregates daily paid campaign metrics."
+    columns:
+      - name: date_date
+        description: "Date of the aggregated campaign performance record."
+        tests:
+          - unique
+          - not_null
+
+      - name: ads_cost
+        description: "Total advertising cost aggregated by date."
+
+      - name: ads_impression
+        description: "Total number of ad impressions aggregated by date."
+
+      - name: ads_clicks
+        description: "Total number of ad clicks aggregated by date."
