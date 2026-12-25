@@ -156,3 +156,26 @@ models:
         description: "Number of times the ad was displayed."
       - name: click
         description: "Number of clicks received by the ad." 
+
+  - name: int_campaigns
+    description: "Intermediate model that combines paid campaign performance data from Adwords, Bing, Criteo, and Facebook."
+    columns:
+      - name: primary_key
+        description: "Unique key for each campaign performance record, inherited from the staging models."
+        tests:
+          - unique
+          - not_null
+      - name: date_date
+        description: "Date of the campaign performance record."
+      - name: paid_source
+        description: "Advertising platform source of the campaign data."
+      - name: campaign_key
+        description: "Identifier of the campaign from the source platform."
+      - name: campaign_name
+        description: "Name of the advertising campaign."
+      - name: ads_cost
+        description: "Advertising cost for the campaign on the given date."
+      - name: impression
+        description: "Number of times the advertisement was displayed."
+      - name: click
+        description: "Number of clicks received by the advertisement."
