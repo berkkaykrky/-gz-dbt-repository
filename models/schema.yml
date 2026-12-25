@@ -6,11 +6,6 @@ sources:
     tables:
       - name: sales
         identifier: raw_gz_sales
-        loaded_at_field: "cast(date_date as timestamp)"
-        freshness:
-          warn_after:
-            count: 90
-            period: day
       - name: product
         identifier: raw_gz_product
       - name: ship
