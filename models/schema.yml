@@ -197,3 +197,38 @@ models:
 
       - name: ads_clicks
         description: "Total number of ad clicks aggregated by date."
+ 
+  - name: finance_campaigns_day
+    description: "Intermediate model that joins daily campaign metrics with daily finance metrics."
+    columns:
+      - name: date
+        description: "Date of the joined campaign and finance record."
+        tests:
+          - unique
+          - not_null
+      - name: operational_margin
+        description: "Operational margin for the given date."
+      - name: ads_margin
+        description: "Margin remaining after subtracting advertising cost from operational margin."
+      - name: avg_basket
+        description: "Average basket value for the given date."
+      - name: ads_cost
+        description: "Total advertising cost for the given date."
+      - name: ads_impression
+        description: "Total number of ad impressions for the given date."
+      - name: ads_clicks
+        description: "Total number of ad clicks for the given date."
+      - name: quantity
+        description: "Total quantity of products sold for the given date."
+      - name: revenue
+        description: "Total revenue generated for the given date."
+      - name: purchase_cost
+        description: "Total purchase cost for the given date."
+      - name: margin
+        description: "Total margin for the given date."
+      - name: shipping_fee
+        description: "Total shipping fees charged for the given date."
+      - name: logcost
+        description: "Total logistics cost for the given date."
+      - name: ship_Cost
+        description: "Total shipping cost for the given date."
