@@ -14,7 +14,7 @@ renamed as (
         concat(cast(date_date as string), '_', cast(campaign_key as string)) as adwords_primary_key,
         campaign_key,
         campgn_name AS campaign_name,
-        CAST(ads_cost AS FLOAT64),
+        CAST(ads_cost AS FLOAT64) AS ads_cost,
         impression,
         click
 
